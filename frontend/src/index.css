@@ -1,0 +1,16 @@
+@import "leaflet/dist/leaflet.css";
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+}
+
+body {
+  background-color: #050505;   /* Match your App background */
+  display: block;              /* REMOVE Vite flex centering */
+  overflow-x: hidden;
+  font-family: 'Lexend', 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  color: #ffffff;
+}
